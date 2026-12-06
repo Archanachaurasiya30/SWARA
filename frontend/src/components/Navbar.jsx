@@ -6,6 +6,7 @@ import { focusRing } from "../utils/ui";
 const links = [
   { to: "/", label: "Home", end: true },
   { to: "/report", label: "Report a Crime" },
+  { to: "/journey", label: "Safe Journey" },
   { to: "/tips", label: "Safety Tips" },
   { to: "/helplines", label: "Helplines" },
 ];
