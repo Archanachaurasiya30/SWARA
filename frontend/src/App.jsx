@@ -8,6 +8,7 @@ import EmergencySOS from "./pages/EmergencySOS";
 import ReportCrime from "./pages/ReportCrime";
 import SafetyTips from "./pages/SafetyTips";
 import Helplines from "./pages/Helplines";
+import SafeJourney from "./pages/SafeJourney";
 
 // Scrolls to the top when the page changes.
 // If the link has a #section (like /#contacts), it scrolls to that section instead.
@@ -42,6 +43,7 @@ export default function App() {
           <Route path="/report" element={<ReportCrime />} />
           <Route path="/tips" element={<SafetyTips />} />
           <Route path="/helplines" element={<Helplines />} />
+          <Route path="/journey" element={<SafeJourney />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
