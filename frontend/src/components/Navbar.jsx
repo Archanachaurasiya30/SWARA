@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Shield, Siren, Menu, X } from "lucide-react";
 import { focusRing } from "../utils/ui";
+import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { to: "/", label: "Home", end: true },
@@ -56,6 +57,7 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           {/* SOS button, always visible */}
           <Link
             to="/sos"
